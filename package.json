@@ -1,0 +1,46 @@
+{
+  "name": "@colnera/lead-review-runner",
+  "version": "0.1.0",
+  "description": "Reference runner for Colnera's signed lead-review webhooks: verifies each request, reviews the exact pull request head with a headless Claude Code client, and optionally posts a comment-only review or merges an accepted pull request.",
+  "license": "MIT",
+  "author": "Colnera",
+  "type": "module",
+  "bin": {
+    "lead-review-runner": "src/cli.mjs"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/cli.mjs",
+    "test": "node --test test/*.test.mjs",
+    "walkthrough": "node walkthrough/run.mjs"
+  },
+  "keywords": [
+    "colnera",
+    "code-review",
+    "pull-request",
+    "github",
+    "webhook",
+    "hmac",
+    "claude-code",
+    "ai-review"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/colnera/lead-review-runner.git"
+  },
+  "homepage": "https://github.com/colnera/lead-review-runner#readme",
+  "bugs": {
+    "url": "https://github.com/colnera/lead-review-runner/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}
